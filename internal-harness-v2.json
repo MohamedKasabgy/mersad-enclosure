@@ -1,0 +1,97 @@
+{
+  "revision": "compact-enclosure-v2-internal-harness",
+  "firmware_sha256": "2022bc94112878d1faf8aceadf77e3a9bb21deb1877cdb55c6793ee0e760be96",
+  "firmware_changes_required": false,
+  "external_power": {
+    "compact_option": "USB-A regulated 5V power lead, cable jacket mechanically captured in case, soldered to labelled ESP32 5V/VIN and GND",
+    "normal_usb_option": "Existing MicroUSB input only if service opening/plug clearance permits; never connect simultaneously with the power lead",
+    "voltage": 5,
+    "vehicle_source": "Regulated car USB charger output or power bank",
+    "direct_12V_input_supported": false,
+    "verification": "Confirm output polarity and 5V with a meter before connecting; use labelled5V/VIN, never3V3/GPIO. Actual HiLetgo seller pinout labels VIN5V. No claim of automotive electrical qualification."
+  },
+  "distribution": {
+    "method": "Two individually insulated soldered splice nodes or tiny perfboard; no breadboard or exposed copper",
+    "3V3": [
+      "ESP32.3V3",
+      "GPS.Qwiic.3V3",
+      "IMU.VIN",
+      "IMU.P0",
+      "IMU.P1"
+    ],
+    "GND": [
+      "ESP32.GND",
+      "GPS.Qwiic.GND",
+      "IMU.GND"
+    ],
+    "unused": [
+      "IMU.3Vo regulator OUTPUT",
+      "IMU.BT"
+    ]
+  },
+  "signals": [
+    {
+      "device": "GPS",
+      "terminal": "SDA",
+      "esp_gpio": 21
+    },
+    {
+      "device": "GPS",
+      "terminal": "SCL",
+      "esp_gpio": 22
+    },
+    {
+      "device": "IMU",
+      "terminal": "SCL/SCK",
+      "esp_gpio": 18
+    },
+    {
+      "device": "IMU",
+      "terminal": "SDA/MISO",
+      "esp_gpio": 19
+    },
+    {
+      "device": "IMU",
+      "terminal": "DI/MOSI",
+      "esp_gpio": 23
+    },
+    {
+      "device": "IMU",
+      "terminal": "CS",
+      "esp_gpio": 27
+    },
+    {
+      "device": "IMU",
+      "terminal": "INT",
+      "esp_gpio": 32
+    },
+    {
+      "device": "IMU",
+      "terminal": "RST",
+      "esp_gpio": 33
+    }
+  ],
+  "construction": {
+    "gps": "Preserve original JST-SH Qwiic plug; compactV2 routed bundle specifically uses LEFT Qwiic socket J2 in the supplied assembly orientation. The opposite socket is electrically parallel but its cable route is not the verified V2 route. Shorten free wire ends only. No GPS PCB solder required. Keep GPS through-hole header rows unpopulated; no added pins or long solder tails beneath the PCB, which seats on its frame.",
+    "imu": "Short insulated soldered wires at SPI/power pads. Tall upright headers/female Dupont housings are not included in the compact5mm-from-PCB-bottom height budget. Trim/remove protruding user-installed header portions as required for low-profile direct wiring. No taller Z-clearance variant is delivered; the two shoes differ in XY only. Two QT ports alone cannot carry required SPI signals.",
+    "esp": "Keep factory header spacers. Short soldered taps at labelled pins; trim exposed tails as necessary within verified envelope, without blanket header removal.",
+    "wire_lengths": "Cut to final modelled internal route after dry assembly, allowing small service slack. Exact cut lengths await route freeze.",
+    "insulation": "Heat-shrink each joint and power splice; separate5V input from3V3 sensor bus. Insulate underside pads where appropriate.",
+    "retention": "PCB trays/clamps mechanically hold boards. Cable-jacket capture and wire channels take cable forces, not solder joints/connectors.",
+    "antenna": "Keep every added PCB/metal fastener away from modelled antenna exclusions; no wire may cross the actual radiating ESP antenna region or GPS ANT prism. Short wires at ESP own header terminals can enter the larger15mm engineering exclusion; route them immediately away and document this RF-test-needed exception. GPS ANT upward."
+  },
+  "assembly_checks": [
+    "Unpowered dry fit for component/header height",
+    "Confirm labelled continuity and no short between rails/GND",
+    "Use exactly one5V power source",
+    "Verify actual IMU packets and GPS/phone readings after rewiring",
+    "Repeat BLE/GNSS checks in actual mounted location"
+  ],
+  "physical_assembly_verified": false,
+  "sources": [
+    "https://www.amazon.com/dp/B0718T232Z",
+    "https://m.media-amazon.com/images/I/71CKqXDmOkL._AC_SL1500_.jpg",
+    "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html",
+    "https://learn.adafruit.com/adafruit-9-dof-orientation-imu-fusion-breakout-bno085/pinouts"
+  ]
+}

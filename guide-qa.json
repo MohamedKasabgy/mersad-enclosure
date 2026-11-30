@@ -1,0 +1,22 @@
+{
+  "browser": "actual Chrome",
+  "responsive_checks": [
+    {
+      "viewport_width": 320,
+      "document_width": 320,
+      "horizontal_overflow": false,
+      "images_loaded": 2
+    },
+    {
+      "viewport_width": 1440,
+      "document_width": 1440,
+      "horizontal_overflow": false,
+      "images_loaded": 2
+    }
+  ],
+  "viewport_restored": true,
+  "wiring_anchor_present": true,
+  "local_links_all_exist": true,
+  "guide_sha256": "e4d702c4ff2c7adca968f4f4a93d00fd08f8979d6f7da99f04c68742da434a62",
+  "physical_validation": false
+}

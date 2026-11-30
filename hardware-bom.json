@@ -1,0 +1,110 @@
+{
+  "case_outer_mm": [
+    76,
+    46,
+    32.2
+  ],
+  "case_height_excludes_powerlead_bend": true,
+  "fasteners": [
+    {
+      "part": "M2x3 pan head",
+      "quantity": 4,
+      "use": "ESPheader-supportrails",
+      "nuts": 4
+    },
+    {
+      "part": "M2x12 pan head",
+      "quantity": 4,
+      "use": "IMUshoe tobodyraisednuts",
+      "nuts": 4
+    },
+    {
+      "part": "M2x5 pan head",
+      "quantity": 2,
+      "use": "IMU2leftcornerLclamps, pre-tappedposts",
+      "nuts": 0
+    },
+    {
+      "part": "M2x4 pan head",
+      "quantity": 4,
+      "use": "GPSPCB into2.4mm pre-tappedplasticposts",
+      "nuts": 0
+    },
+    {
+      "part": "M2x5 countersunk",
+      "quantity": 3,
+      "use": "GPSframe into horizontal sidewall interface",
+      "nuts": 0
+    },
+    {
+      "part": "M2x8 countersunk",
+      "quantity": 3,
+      "use": "lid",
+      "nuts": 3
+    },
+    {
+      "part": "M2x8 pan head",
+      "quantity": 2,
+      "use": "powercable2-piececlamp",
+      "nuts": 2
+    }
+  ],
+  "M2_nuts_total": 13,
+  "fastener_material": "Nylonrecommendedall; mandatoryatRF/IMU/GPSpositions. No metalstandoff/screwintoantennaregions.",
+  "printed_parts": {
+    "body": 1,
+    "lid": 1,
+    "esp38_datum_rail": 1,
+    "esp38_adjustable_rail": 1,
+    "imu_shoe_seller_38x36": "1ORreferenceprofile, neverboth",
+    "imu_shoe_reference_25_4x22_86": "alternativeonly",
+    "imu_corner_clamp_lower": 1,
+    "imu_corner_clamp_upper": 1,
+    "gps15733_three_point_frame": 1,
+    "power_cable_clamp_base": 1,
+    "power_cable_clamp_top": 1,
+    "distribution_locking_cover": 1,
+    "esp_edge_fit_coupon": "fitcheckfirst",
+    "m2_spacer_1mm": "optionalonly; changesstackheightneedsrecheck"
+  },
+  "additional_parts": [
+    "USB-A5Vtwo-wirepowerlead3.5mmouterdiameter",
+    "14x7x1.6mmcutperfboard2isolated3V3/GNDrails",
+    "shortthinflexibleinsulatedsensorwires0.6mmODinunderheaderpowerchannel",
+    "heatshrinkandKaptoninsulation",
+    "M2tapforplasticpilotpostsbeforeelectronicsassembly"
+  ],
+  "print_instructions": {
+    "material": "PETG prototype, ASA optional with suitable printer; avoid hot-car PLA",
+    "nozzle_mm": 0.4,
+    "layer_mm": 0.2,
+    "perimeters": 4,
+    "infill_percent": 35,
+    "GPS_frame": "Build-plate supports under raised frame bars/ears; lowest4postpads0.8mm below bars. Remove supports and pre-tapM2 before electronics.",
+    "lid": "STL alreadyflatoutsidefacebed/skirtup",
+    "power_cable_clamp_top": "STL alreadyflatoutsidefacebed/grooveup",
+    "thin_distribution_cover": "0.6mm=3layers at0.2; printsolid, inspectlatches",
+    "spacer": "Optionalspacer changesheight; do notaddblindly underGPS withoutrecheck"
+  },
+  "assembly_order": [
+    "PrintfitcouponandsmallIMUshoeprofilesfirst; chooseprofilethatseatsactualPCBwithoutforcing.",
+    "Insert13nylonnutsintofloor/sidepocketswithpoweroff.",
+    "Build14x7mm3V3/GNDstarboard,inspectforshorts,insertretainingcover.",
+    "InstallESP38between2rails:antenna-leftUSB-right,headerspacersretained,tails<=3mmunderPCB, tighten4M2x3.",
+    "Routeunderheaderpairedpowerwiresthroughdesignated2.2mmwidechannel;tailsandinsulationmustnotrub.",
+    "Capture5VUSB-Acablein2-piececlampwith2M2x8;meter5V+polaritybeforeVIN/GNDsolder.",
+    "SoldercanonicalGPSI2CandIMUSPIshortwires,insulateandtieharnesstocarrier.",
+    "FixoneIMUshoe4M2x12;rigidIMUcornerseats+2M2x5Lclamps,opposite2moldedhoods.",
+    "MountGPSonframe4M2x4nylonscrewsintoself-prethreadedposts;framefixed3horizontalM2x5.",
+    "Continuity+shortcheckpoweredoff,thenpowerandBLE/IMU/GPSoutdoorfunctionalcheck.",
+    "Fitlid3M2x8;verifywireclearanceandnoforce."
+  ],
+  "critical_assumptions": [
+    "ESP48.26x25.4ASINsellerdrawing, not60x32engineeringenvelope.",
+    "IMUexactASINseller38x36inconsistentwithheaderpitch; twoalternatefixedshoes\u2014notassertionthatcloneismatchedAdafruit.",
+    "No actualprinting/fit/thermal/vibration/RFverification.",
+    "GPSframepostsunderside20.0mmvsIMUcomponentallowancetop18.8:minimum1.2mmnominalgapat4posts, inspectactualheights.",
+    "No simultaneousmain5VleadandMicroUSBservicepower.",
+    "Printedtappedpostsareprototypejoints, hand-tightonly; inspectbeforevehicleuse."
+  ]
+}

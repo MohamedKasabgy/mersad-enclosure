@@ -1,0 +1,64 @@
+{
+  "result": "PASS",
+  "checked_signals": [
+    {
+      "device": "GPS",
+      "terminal": "SDA",
+      "firmware_constant": "GPS_SDA",
+      "gpio": 21,
+      "match": true
+    },
+    {
+      "device": "GPS",
+      "terminal": "SCL",
+      "firmware_constant": "GPS_SCL",
+      "gpio": 22,
+      "match": true
+    },
+    {
+      "device": "IMU",
+      "terminal": "SCL/SCK",
+      "firmware_constant": "IMU_SCK",
+      "gpio": 18,
+      "match": true
+    },
+    {
+      "device": "IMU",
+      "terminal": "SDA/MISO",
+      "firmware_constant": "IMU_MISO",
+      "gpio": 19,
+      "match": true
+    },
+    {
+      "device": "IMU",
+      "terminal": "DI/MOSI",
+      "firmware_constant": "IMU_MOSI",
+      "gpio": 23,
+      "match": true
+    },
+    {
+      "device": "IMU",
+      "terminal": "CS",
+      "firmware_constant": "IMU_CS",
+      "gpio": 27,
+      "match": true
+    },
+    {
+      "device": "IMU",
+      "terminal": "INT",
+      "firmware_constant": "IMU_INT",
+      "gpio": 32,
+      "match": true
+    },
+    {
+      "device": "IMU",
+      "terminal": "RST",
+      "firmware_constant": "IMU_RST",
+      "gpio": 33,
+      "match": true
+    }
+  ],
+  "firmware_unchanged_sha256": "2022bc94112878d1faf8aceadf77e3a9bb21deb1877cdb55c6793ee0e760be96",
+  "physical_wiring_test_performed": false,
+  "meaning": "Documented GPIO values match installed release source; does not verify a newly soldered physical harness."
+}

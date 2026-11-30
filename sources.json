@@ -1,0 +1,120 @@
+{
+  "revision": "compact-custom-case-v2",
+  "outer_mm": [
+    76,
+    46,
+    32.2
+  ],
+  "volume_reduction_percent": 37.4,
+  "scope": "Reference-derived geometry and documented wiring; no physical printed fit or automotive qualification",
+  "documents": [
+    {
+      "file": "cad-v2/hardware-bom.json",
+      "sha256": "8fe33eedf64eff387b235865e3ddf7e184a744829905b07b2d65198b27fbea28"
+    },
+    {
+      "file": "cad-v2/parameters.json",
+      "sha256": "423c9479f612d1aa29a342e716f86c7f0022c500f6a37536c1311d55f25b104f"
+    },
+    {
+      "file": "cad-v2/verification.json",
+      "sha256": "3c12e1afadc06a9c4d0cacc76dd7673f5ae873e0c76023a015c1d867f879c240"
+    },
+    {
+      "file": "cad-v2/gps-official.brd",
+      "sha256": "830a23d14adab0c63729eef13de2ab23ee308e872f7e967966d47ca0b971e40d"
+    },
+    {
+      "file": "hardware-reference/internal-harness-v2.json",
+      "sha256": "a11176be028b4d391e32b9e88589ac42b04bb39abe477b4b941647ddae5e03a7"
+    },
+    {
+      "file": "hardware-reference/harness-code-consistency.json",
+      "sha256": "c06ea27cf288ca50e098d1606b8c5e85b7510c4af7639b7680ea74f271558835"
+    },
+    {
+      "file": "hardware-reference/imu-dimension-evidence.json",
+      "sha256": "1c0859486ac64e91ead263bfd807c868af8a48e5d3caf93b028c0d4e0ff19626"
+    },
+    {
+      "file": "design-reference/mechanical-esp32/evidence.json",
+      "sha256": "ec43364736bc2e76fd37e6e7a06d3b61918eb24e5725cb64e84d43c6ac7412c8"
+    }
+  ],
+  "external_sources": [
+    {
+      "topic": "لوحةESP38 الفعليةحسبASIN",
+      "url": "https://www.amazon.com/dp/B0718T232Z",
+      "dimension_image": "https://m.media-amazon.com/images/I/41eeUK0Dz8L.jpg",
+      "board_mm": [
+        48.26,
+        25.4
+      ],
+      "pin_pitch_mm": 2.54,
+      "row_spacing_mm": 22.86,
+      "pins": 38,
+      "basis": "صورةأبعادالبائعللموديل3-01-1287؛ الارتفاعالمجمعغيرمنشور"
+    },
+    {
+      "topic": "GPS-15733 الرسمي",
+      "url": "https://www.sparkfun.com/sparkfun-gps-breakout-neo-m9n-chip-antenna-qwiic.html",
+      "cad_repository": "https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N",
+      "pcb_mm": [
+        40.64,
+        32.9946
+      ],
+      "basis": "ملفEagle الرسميالمخزّنفيgps-official.brd؛ ليسمقاسموديولu-blox وحده"
+    },
+    {
+      "topic": "IMU العامالمطلوبB0FHPBBC8N",
+      "url": "https://www.amazon.sa/dp/B0FHPBBC8N",
+      "seller_image": "https://m.media-amazon.com/images/I/619yMqo2XRL._SL1500_.jpg",
+      "seller_claim_mm": [
+        38,
+        36
+      ],
+      "reference_pcb_mm": [
+        25.4,
+        22.86
+      ],
+      "basis": "تعارضصورةالبائعمعهندسةتباعدالسنون؛ حذاءانبديلانمنفصلان؛ إحداثياتفتحاتالنسخةالعامةغيرمفترضة"
+    },
+    {
+      "topic": "مرجعإشاراتBNO085 ووضعSPI",
+      "url": "https://learn.adafruit.com/adafruit-9-dof-orientation-imu-fusion-breakout-bno085/pinouts",
+      "basis": "مرجعأسماءالإشاراتفقط؛ ليسإثباتاًأنالنسخةالعامةتطابقأبعادAdafruit"
+    },
+    {
+      "topic": "مداخلطاقةESP32 كبدائلمتبادلة",
+      "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html",
+      "basis": "مرجعلمنهجطاقة5V/GND أوUSB؛ اتبعالكتابةعلىلوحةHiLetgo ولا تجمعالمصدرين"
+    },
+    {
+      "topic": "خامةASA",
+      "url": "https://help.prusa3d.com/article/asa_1809",
+      "basis": "مقاومةالحرارةوالأشعةوقواعدالطباعة؛ لاتعنيتأهيلالصندوقفيمركبة"
+    },
+    {
+      "topic": "خامةPETG",
+      "url": "https://help.prusa3d.com/article/petg_2059",
+      "basis": "نموذجتركيبأولي؛ لايوجدتحققحراريخاصبهذاالصندوق"
+    }
+  ],
+  "gps_socket_route": "LEFT Qwiic J2 in supplied assembly orientation; opposite parallel socket route not verified",
+  "gps_header_rows": "Remain unpopulated; no addedpins or undersidetails",
+  "imu_shoes": "XY alternatives only, same5mm vertical allowance, no tallerZvariant",
+  "physical_checks": {
+    "printed": false,
+    "actual_fit": false,
+    "vibration": false,
+    "RF": false,
+    "thermal": false,
+    "weatherproof": false
+  },
+  "rf_exception": [
+    "No represented wire crosses activeESPantenna prismx4..12 or GPSselectedANTprism.",
+    "GPS/IMU own ESP-header stubs/spine atx19.7enter the15mm engineering exclusion; retained as explicit exception, reception needs physicaltest.",
+    "Allfastenersnylon; no metallic/signal/power additions in GPSANTselectedprism."
+  ],
+  "firmware_changes_required": false
+}

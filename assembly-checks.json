@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "PCB_plastic": [],
+    "mechanical_pairs": [],
+    "wire_plastic": [],
+    "fastener_interference": [],
+    "header_interference": [],
+    "component_allowance_interference": [],
+    "wire_active_ANT": []
+  },
+  "nominal_pass": true,
+  "fastener_core_radius_note": "Pilot threaded interfaces intentionally checked at0.85mm core. M2major1mm threads deliberately bite pre-tapped plastic.",
+  "factory_header_note": "2.5mm plastic strip; PCBbottom5.5; tails modeled3.0mmunderPCB (bottom2.5). Trim only excess ends, retain factory spacers.",
+  "component_model_note": "Engineering inset package allowances, not measured exact actual chip CAD."
+}

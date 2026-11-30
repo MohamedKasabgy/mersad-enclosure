@@ -1,0 +1,208 @@
+{
+  "release": "MERSAD_Custom_Enclosure_V2",
+  "outer_mm": [
+    76,
+    46,
+    32.2
+  ],
+  "status": "REFERENCE_DERIVED_VARIANT_TOLERANT_PHYSICAL_FIT_NOT_TESTED",
+  "stl_parts": 14,
+  "nominal_assembly_checks_pass": true,
+  "files": [
+    {
+      "path": "BOM.csv",
+      "bytes": 5076,
+      "sha256": "c41b20bcb5399324a30e99aa45ed5ba49d339ffa278da0fed8e25b3ec7477c92"
+    },
+    {
+      "path": "CAD_EDITING.md",
+      "bytes": 3297,
+      "sha256": "5846240c9744cfd0d9dc2f4db9dde1a6da65df6844d2b06226062a73039c06c7"
+    },
+    {
+      "path": "MersadCustomV2.scad",
+      "bytes": 20562,
+      "sha256": "48a4084e8c144e8d4f7cb1196ed034e7f95025e5173c61a8368ba529c2b8b4db"
+    },
+    {
+      "path": "READ_ME_FIRST_AR.html",
+      "bytes": 24874,
+      "sha256": "e4d702c4ff2c7adca968f4f4a93d00fd08f8979d6f7da99f04c68742da434a62"
+    },
+    {
+      "path": "START_HERE.txt",
+      "bytes": 1486,
+      "sha256": "30a2b21d132c581c44d84a50e65cc8804ab6a7454b94be9787fb49d47769407f"
+    },
+    {
+      "path": "assembly-checks.json",
+      "bytes": 662,
+      "sha256": "025bf657ffbe312b0551f3d804dada3aa635875ca332c381ceee34a85aea0976"
+    },
+    {
+      "path": "build_v2.py",
+      "bytes": 22436,
+      "sha256": "d206e178fbecfe696d21f800676ef716a534ddf1dba7b1e3b3d2f97121e49f2a"
+    },
+    {
+      "path": "check_assembly.py",
+      "bytes": 12109,
+      "sha256": "bdd78d22a27050b703dfb670b0bedb477ed9b659100b9eac42a40f00f7ab6626"
+    },
+    {
+      "path": "guide-qa.json",
+      "bytes": 540,
+      "sha256": "edefb60cfe89bcdc2be4331829ab2be4b4867749e95cde97a7e0116b20072d62"
+    },
+    {
+      "path": "hardware-bom.json",
+      "bytes": 4157,
+      "sha256": "8fe33eedf64eff387b235865e3ddf7e184a744829905b07b2d65198b27fbea28"
+    },
+    {
+      "path": "harness-code-consistency.json",
+      "bytes": 1422,
+      "sha256": "c06ea27cf288ca50e098d1606b8c5e85b7510c4af7639b7680ea74f271558835"
+    },
+    {
+      "path": "harness-route-lengths.json",
+      "bytes": 1597,
+      "sha256": "61e03feb5cc24dcbbce7e8c57715754ba995ef5d1fc2c449ac23c48c02acf1b3"
+    },
+    {
+      "path": "harness.csv",
+      "bytes": 3014,
+      "sha256": "4a1ebcfde98414b3dbc536e324224472ad74d32e0533ac66e354b532e1593eea"
+    },
+    {
+      "path": "internal-harness-v2.json",
+      "bytes": 4428,
+      "sha256": "a11176be028b4d391e32b9e88589ac42b04bb39abe477b4b941647ddae5e03a7"
+    },
+    {
+      "path": "package_release.py",
+      "bytes": 3359,
+      "sha256": "57672538e0112a8768d95c6a5b922b2747042719c18c8cd2145e5e7657814539"
+    },
+    {
+      "path": "parameters.json",
+      "bytes": 1017,
+      "sha256": "423c9479f612d1aa29a342e716f86c7f0022c500f6a37536c1311d55f25b104f"
+    },
+    {
+      "path": "preview/assembled-cutaway.png",
+      "bytes": 77724,
+      "sha256": "db42cf4dd2996fa4473c35fcee82bbb141a6b5b68a9737647586fddbe0fd024d"
+    },
+    {
+      "path": "preview/closed-case.png",
+      "bytes": 47031,
+      "sha256": "1c328a892c75cb7d71af38b278e83568630ba5f65d55882899ce5c36dca646a3"
+    },
+    {
+      "path": "preview/dimensioned-layout.png",
+      "bytes": 96670,
+      "sha256": "60d59c3f95f60aa2afe7815be9a1f8ecc1653feaed754560f4e0bb6bdd5e3d9a"
+    },
+    {
+      "path": "preview/exploded-assembly.png",
+      "bytes": 66613,
+      "sha256": "5cdaba96766ffe7dd1128bc1f020f5a3054c48f518d24a02a201e788c316862c"
+    },
+    {
+      "path": "preview/internal-harness-section.png",
+      "bytes": 85618,
+      "sha256": "35d6adbfdd237ff4103a06f1417825225be38ca73ae472ada8dcb94dd60e4e1a"
+    },
+    {
+      "path": "render_final.py",
+      "bytes": 6516,
+      "sha256": "93c7875e4f3fffcff84692a1aa36811135588d70cff9b5a8c710726b4a81ffb6"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 61,
+      "sha256": "27eaf8811ef0141f99772d10d8f799a1aa560086e7109f480c473d8a594084ed"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 4782,
+      "sha256": "f0a2496f72edd745b371c9c3e8407ea92fbf637abacaab324c2f356c8e600cd8"
+    },
+    {
+      "path": "stl/body.stl",
+      "bytes": 256784,
+      "sha256": "86d5cdc1efcd144694feb9e8007c51f75b31c65657ccb4e7858db1155c6b7795"
+    },
+    {
+      "path": "stl/distribution_locking_cover.stl",
+      "bytes": 11484,
+      "sha256": "7255e51aa95f55df181b01d385d05d4338e1a52dfa4830b065e0c34819be399d"
+    },
+    {
+      "path": "stl/esp38_adjustable_rail.stl",
+      "bytes": 26384,
+      "sha256": "4882559d295ddcbb22f80ba6e9bb2dc5659a6def70a1d88cf36aa09beb6cc6b2"
+    },
+    {
+      "path": "stl/esp38_datum_rail.stl",
+      "bytes": 27384,
+      "sha256": "a4c87ca66edf46a561401fedffdf373cd9499d1296f301ce2e003d938f1f0486"
+    },
+    {
+      "path": "stl/esp_edge_fit_coupon.stl",
+      "bytes": 26884,
+      "sha256": "9c49d874f1b5a2f6b7db722fa7859498ea9c8ff6a043873150a4b505b2be7077"
+    },
+    {
+      "path": "stl/gps15733_three_point_frame.stl",
+      "bytes": 78484,
+      "sha256": "81061438d0cab2d5d633093ecd66c740a9db2d795e09242e9c1dc2025f1aef16"
+    },
+    {
+      "path": "stl/imu_corner_clamp_lower.stl",
+      "bytes": 6484,
+      "sha256": "ebc5908fa84106b4356e312cd6e121c2473f2adf7f4f6bf108ad69197d5119c3"
+    },
+    {
+      "path": "stl/imu_corner_clamp_upper.stl",
+      "bytes": 6484,
+      "sha256": "5a9fcea2e1cb48c8729c24f8b2646d024999be33f95ea0c32919becaf24bf54b"
+    },
+    {
+      "path": "stl/imu_shoe_reference_25_4x22_86.stl",
+      "bytes": 107984,
+      "sha256": "34add7e5210b875d6d0113e0da64987f5440fc2f939af971367c1db8b0c5c629"
+    },
+    {
+      "path": "stl/imu_shoe_seller_38x36.stl",
+      "bytes": 111084,
+      "sha256": "5294a51d42413db5c6ebb4628a08a2fe532658cfd28e19b7a63641ee4ca7c299"
+    },
+    {
+      "path": "stl/lid.stl",
+      "bytes": 35084,
+      "sha256": "ec306fb59d87b4bb3f90979e583a2452d3c7de7e1339da91a1fa02bb464e1f63"
+    },
+    {
+      "path": "stl/m2_spacer_1mm.stl",
+      "bytes": 9684,
+      "sha256": "7fd74a950354293fed28350454d4e20a1cfbf79ed3c9e9b3e051985357c3cb4d"
+    },
+    {
+      "path": "stl/power_cable_clamp_base.stl",
+      "bytes": 13284,
+      "sha256": "b02234e4a4aa91cbb11ae097d7e60115168acf059a0b212b057cebdba52fbecb"
+    },
+    {
+      "path": "stl/power_cable_clamp_top.stl",
+      "bytes": 13384,
+      "sha256": "3d719d6d44ebe42c02c3c6fb37aedbd0b29fed86c7e0a4ae7194a004e123370c"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 8824,
+      "sha256": "3c12e1afadc06a9c4d0cacc76dd7673f5ae873e0c76023a015c1d867f879c240"
+    }
+  ]
+}

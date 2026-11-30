@@ -1,0 +1,295 @@
+{
+  "status": "REFERENCE_DERIVED_VARIANT_TOLERANT_NOT_PHYSICALLY_FIT_TESTED",
+  "outer_mm": [
+    76.0,
+    46.0,
+    32.199999999999996
+  ],
+  "old_outer_mm": [
+    84,
+    56,
+    38.2
+  ],
+  "volume_reduction_percent": 37.4,
+  "mesh_checks": [
+    {
+      "part": "body",
+      "watertight": true,
+      "positive_volume": true,
+      "consistent_normals": true,
+      "components": 1,
+      "dimensions_mm": [
+        76.0,
+        46.0,
+        30.4
+      ],
+      "sha256": "86d5cdc1efcd144694feb9e8007c51f75b31c65657ccb4e7858db1155c6b7795"
+    },
+    {
+      "part": "lid",
+      "watertight": true,
+      "positive_volume": true,
+      "consistent_normals": true,
+      "components": 1,
+      "dimensions_mm": [
+        76.0,
+        46.0,
+        4.0
+      ],
+      "sha256": "ec306fb59d87b4bb3f90979e583a2452d3c7de7e1339da91a1fa02bb464e1f63"
+    },
+    {
+      "part": "esp38_datum_rail",
+      "watertight": true,
+      "positive_volume": true,
+      "consistent_normals": true,
+      "components": 1,
+      "dimensions_mm": [
+        51.6,
+        6.15,
+        5.65
+      ],
+      "sha256": "a4c87ca66edf46a561401fedffdf373cd9499d1296f301ce2e003d938f1f0486"
+    },
+    {
+      "part": "esp38_adjustable_rail",
+      "watertight": true,
+      "positive_volume": true,
+      "consistent_normals": true,
+      "components": 1,
+      "dimensions_mm": [
+        51.6,
+        6.1,
+        5.65
+      ],
+      "sha256": "4882559d295ddcbb22f80ba6e9bb2dc5659a6def70a1d88cf36aa09beb6cc6b2"
+    },
+    {
+      "part": "imu_shoe_seller_38x36",
+      "watertight": true,
+      "positive_volume": true,
+      "consistent_normals": true,
+      "components": 1,
+      "dimensions_mm": [
+        48.6,
+        42.0,
+        4.35
+      ],
+      "sha256": "5294a51d42413db5c6ebb4628a08a2fe532658cfd28e19b7a63641ee4ca7c299"
+    },
+    {
+      "part": "imu_shoe_reference_25_4x22_86",
+      "watertight": true,
+      "positive_volume": true,
+      "consistent_normals": true,
+      "components": 1,
+      "dimensions_mm": [
+        46.7,
+        42.0,
+        4.35
+      ],
+      "sha256": "34add7e5210b875d6d0113e0da64987f5440fc2f939af971367c1db8b0c5c629"
+    },
+    {
+      "part": "imu_corner_clamp_lower",
+      "watertight": true,
+      "positive_volume": true,
+      "consistent_normals": true,
+      "components": 1,
+      "dimensions_mm": [
+        7.0,
+        8.0,
+        1.6
+      ],
+      "sha256": "ebc5908fa84106b4356e312cd6e121c2473f2adf7f4f6bf108ad69197d5119c3"
+    },
+    {
+      "part": "imu_corner_clamp_upper",
+      "watertight": true,
+      "positive_volume": true,
+      "consistent_normals": true,
+      "components": 1,
+      "dimensions_mm": [
+        7.0,
+        8.0,
+        1.6
+      ],
+      "sha256": "5a9fcea2e1cb48c8729c24f8b2646d024999be33f95ea0c32919becaf24bf54b"
+    },
+    {
+      "part": "gps15733_three_point_frame",
+      "watertight": true,
+      "positive_volume": true,
+      "consistent_normals": true,
+      "components": 1,
+      "dimensions_mm": [
+        40.96,
+        42.2,
+        3.6
+      ],
+      "sha256": "81061438d0cab2d5d633093ecd66c740a9db2d795e09242e9c1dc2025f1aef16"
+    },
+    {
+      "part": "power_cable_clamp_base",
+      "watertight": true,
+      "positive_volume": true,
+      "consistent_normals": true,
+      "components": 1,
+      "dimensions_mm": [
+        12.0,
+        12.0,
+        2.0
+      ],
+      "sha256": "b02234e4a4aa91cbb11ae097d7e60115168acf059a0b212b057cebdba52fbecb"
+    },
+    {
+      "part": "power_cable_clamp_top",
+      "watertight": true,
+      "positive_volume": true,
+      "consistent_normals": true,
+      "components": 1,
+      "dimensions_mm": [
+        12.0,
+        12.0,
+        3.0
+      ],
+      "sha256": "3d719d6d44ebe42c02c3c6fb37aedbd0b29fed86c7e0a4ae7194a004e123370c"
+    },
+    {
+      "part": "distribution_locking_cover",
+      "watertight": true,
+      "positive_volume": true,
+      "consistent_normals": true,
+      "components": 1,
+      "dimensions_mm": [
+        14.3868,
+        7.4,
+        0.6
+      ],
+      "sha256": "7255e51aa95f55df181b01d385d05d4338e1a52dfa4830b065e0c34819be399d"
+    },
+    {
+      "part": "esp_edge_fit_coupon",
+      "watertight": true,
+      "positive_volume": true,
+      "consistent_normals": true,
+      "components": 1,
+      "dimensions_mm": [
+        10.0,
+        36.0,
+        5.65
+      ],
+      "sha256": "9c49d874f1b5a2f6b7db722fa7859498ea9c8ff6a043873150a4b505b2be7077"
+    },
+    {
+      "part": "m2_spacer_1mm",
+      "watertight": true,
+      "positive_volume": true,
+      "consistent_normals": true,
+      "components": 1,
+      "dimensions_mm": [
+        4.8,
+        4.8,
+        1.0
+      ],
+      "sha256": "7fd74a950354293fed28350454d4e20a1cfbf79ed3c9e9b3e051985357c3cb4d"
+    }
+  ],
+  "solid_collisions": [],
+  "RF_checks": {
+    "no_added_PCB_in_GPS_ANT_engineering_exclusion": true,
+    "no_added_PCB_in_ESP_15mm_front_exclusion": true
+  },
+  "representative_bundle_RF_checks": {
+    "USB5V_captured_lead": {
+      "GPS_RF_intersection_mm3": 0.0,
+      "ESP_RF_intersection_mm3": 0.0
+    },
+    "USB5V_to_VIN": {
+      "GPS_RF_intersection_mm3": 0.0,
+      "ESP_RF_intersection_mm3": 0.0
+    },
+    "GPS_four_wire_bundle": {
+      "GPS_RF_intersection_mm3": 0.0,
+      "ESP_RF_intersection_mm3": 58.275986
+    },
+    "IMU_SPI_bundle_left": {
+      "GPS_RF_intersection_mm3": 0.0,
+      "ESP_RF_intersection_mm3": 39.485226
+    },
+    "IMU_SPI_bundle_under": {
+      "GPS_RF_intersection_mm3": 0.0,
+      "ESP_RF_intersection_mm3": 0.0
+    },
+    "power_star_to_ESP": {
+      "GPS_RF_intersection_mm3": 0.0,
+      "ESP_RF_intersection_mm3": 0.0
+    },
+    "power_star_to_IMU": {
+      "GPS_RF_intersection_mm3": 0.0,
+      "ESP_RF_intersection_mm3": 10.294566
+    }
+  },
+  "minimum_wall_mm": 1.8,
+  "floor_mm": 1.8,
+  "lid_fit_per_side_mm": 0.3,
+  "fasteners": "M2; nylon mandatory at GPS/support/antenna-side positions; captive nuts/torque hand-tight only",
+  "gaps_mm": {
+    "ESP_max_top_to_IMU_frame": 0.6000000000000014,
+    "IMU_max_top_to_GPS_frame": 2.0,
+    "GPS_max_top_to_lid": 1.5,
+    "IMU_allowance_to_GPS_threaded_post": 1.2
+  },
+  "physical_checks": {
+    "printed": false,
+    "actual_fit": false,
+    "vibration": false,
+    "RF": false,
+    "thermal": false,
+    "weatherproof": false
+  },
+  "caveats": [
+    "Seller IMU drawing38x36mm conflicts with scale/pitch; interchangeable dedicated shoe also provided for reference25.4x22.86. Actual clone hole coordinates NEVER assumed.",
+    "PCB/socket/header assembled heights are conservative engineering allowances, not measured actual heights.",
+    "ESP factory headers retained; solder taps/trimmed pin ends require inspection for shorts and clearance.",
+    "ESP mounting uses tiny outer edge lips away from the RF region, no invented PCB mounting holes.",
+    "M2 printed prototype holes may need drill/ream; do not force screw through electronics.",
+    "SCAD exact CSG generated but OpenSCAD executable not available to recompile it; STL mesh checks use canonical Manifold builder.",
+    "Wiring geometry shows routed bundles; inspect each actual terminal against harness.csv, not geometric bundle endpoints."
+  ],
+  "expanded_assembly_checks": {
+    "PCB_plastic": [],
+    "mechanical_pairs": [],
+    "wire_plastic": [],
+    "fastener_interference": [],
+    "header_interference": [],
+    "component_allowance_interference": [],
+    "wire_active_ANT": []
+  },
+  "all_nominal_checks_pass": true,
+  "RF_notes": [
+    "No represented wire crosses activeESPantenna prismx4..12 or GPSselectedANTprism.",
+    "GPS/IMU own ESP-header stubs/spine atx19.7enter the15mm engineering exclusion; retained as explicit exception, reception needs physicaltest.",
+    "Allfastenersnylon; no metallic/signal/power additions in GPSANTselectedprism."
+  ],
+  "fastener_pairs_interference": [],
+  "fastener_wire_interference": [],
+  "factory_header_model": {
+    "plastic_thickness_mm": 2.5,
+    "tail_under_PCB_mm": 3.0,
+    "solder_tail_bottom_z_mm": 2.5,
+    "floor_clearance_mm": 0.7,
+    "tail_note": "Trim excesssoldertails only, preservefactoryheaderplastic. Inspectallactualsolderjoints/IMUuprightheaders; IMU5mmoverallbudgetrequireslowprofiledirectsolder."
+  },
+  "print_orientation": {
+    "lid": "outer flat face down, locating skirt up; STL already rotated",
+    "power_cable_clamp_top": "outer flat face down, groove up; STL already rotated",
+    "other_parts": "flat minimum-Z base on bed; ESPrail lips/hoods small bridges need slicer preview"
+  },
+  "reference_shoe_checks": {
+    "PCB_plastic": [],
+    "wires_plastic": [],
+    "fasteners_plastic_PCB": []
+  },
+  "reference_shoe_routing_note": "Reference-size variant leftSPIfanout uses centerY23; rightSPIfanout ends atX48.59,Y23 rather than seller-size route. Terminal-specific wirefanout needs dryfit; no reusedassumedcloneholepattern."
+}
